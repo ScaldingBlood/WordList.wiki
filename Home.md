@@ -1,4 +1,4 @@
-                                                    Wordlist项目建议书``
+-----                                                  Wordlist项目建议书
 一、项目名称
    Wordlist
 二、项目介绍
